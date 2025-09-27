@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <title>MCU 4 U Home</title>
+</head>
+<body>
+    <header>
+        <!--This is web site name-->
+        <a href="#" class="name">MCU 4 U</a>
+
+        <!--This is navigation bar-->
+        <ul class="navigation">
+            <li><a href="index.html" ><i class="fa fa-home" aria-hidden="true"></i></a></li>
+            <li><a href="films.html" >Movies</a></li>
+            <li><a href="tvshows.html" >TV Series</a></li>
+            <li><a href="upcoming.html" >UP Coming</a></li>
+            <li><a href="index.html" >News</a></li>
+        </ul>
+
+        <!--This is the search bar-->
+        <div class="search">
+            <input type="text" placeholder="Search">
+            <i class="fa fa-search" aria-hidden="true"></i>
+        </div>
+    </header>
+
+
+
+    <!--Home-->
+    <section class="home swiper" id="home">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide conatiner">
+                <img src="Images/Home-Slideshow/blackpanther-01-background.jpg" alt="">
+            </div>
+
+
+            <div class="swiper-slide conatiner">
+                <img src="Images/Home-Slideshow/deadpoolandwolverine-background.jpg" alt="">
+            </div>
+
+
+            <div class="swiper-slide conatiner">
+                <img src="Images/Home-Slideshow/Avengers-background.jpeg" alt="">
+            </div>
+
+
+            <div class="swiper-slide conatiner">
+                <img src="Images/Home-Slideshow/blackwidow-background.jpg" alt="">
+            </div>
+
+
+            <div class="swiper-slide conatiner">
+                <img src="Images/Home-Slideshow/themarvels-background.jpeg" alt="">
+            </div>
+
+
+            <div class="swiper-slide conatiner">
+                <img src="Images/Home-Slideshow/antmanandthewaspquantumania-background.jpg" alt="">
+            </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+    </section>
+
+
+
+    <!--Film cards-->
+    <section class="movies" id="movies" >
+        <h2 class="heading">Marvel Movies</h2>
+
+        <div class="movies-container">
+
+            <!--box 01-->
+            <div class="box" onclick="goToCarousel(1)">
+                <div class="box-img">
+                    <img src="Images/Film-card/ironman_lob_crd_01_3.jpg" alt="">
+                </div>
+                <h3>Iron Man</h3>
+                <span>2008</span>  
+            </div>
+
+
+            <!--box 02-->
+            <div class="box" onclick="goToCarousel(2)">
+                <div class="box-img">
+                    <img src="Images/Film-card/theincrediblehulk_lob_crd_03.jpg" alt="">
+                </div>
+                <h3>The Incredible Hulk</h3>
+                <span>2008</span>  
+            </div>
+
+            <!--box 03-->
+            <div class="box" onclick="goToCarousel(3)">
+                <div class="box-img">
+                    <img src="Images/Film-card/ironman2_lob_crd_01_3.jpg" alt="">
+                </div>
+                <h3>Iron man 2</h3>
+                <span>2010</span>  
+            </div>
+
+            <!--box 04-->
+            <div class="box" onclick="goToCarousel(4)">
+                <div class="box-img">
+                    <img src="Images/Film-card/thor_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>Thor</h3>
+                <span>2011</span>  
+            </div>
+
+            <!--box 05-->
+            <div class="box" onclick="goToCarousel(5)">
+                <div class="box-img">
+                    <img src="Images/Film-card/captainamerica_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>Captain America: The First Avenger</h3>
+                <span>2011</span>  
+            </div>
+
+            <!--box 06-->
+            <div class="box" onclick="goToCarousel(6)">
+                <div class="box-img">
+                    <img src="Images/Film-card/theavengers_lob_crd_03.jpg" alt="">
+                </div>
+                <h3>The Avengers</h3>
+                <span>2012</span>  
+            </div>
+
+            <!--box 07-->
+            <div class="box" onclick="goToCarousel(7)">
+                <div class="box-img">
+                    <img src="Images/Film-card/ironman3_lob_crd_01_10.jpg" alt="">
+                </div>
+                <h3>Iron man 3</h3>
+                <span>2013</span>  
+            </div>
+
+            <!--box 08-->
+            <div class="box" onclick="goToCarousel(8)">
+                <div class="box-img">
+                    <img src="Images/Film-card/thorthedarkworld_lob_crd_02_1.jpg" alt="">
+                </div>
+                <h3>Thor: THe Dark World</h3>
+                <span>2013</span>  
+            </div>
+
+            <!--box 09-->
+            <div class="box" onclick="goToCarousel(9)">
+                <div class="box-img">
+                    <img src="Images/Film-card/captainamericathewintersoldier_lob_crd_01_1.jpg" alt="">
+                </div>
+                <h3>Captain America: The Winter Soldier</h3>
+                <span>2014</span>  
+            </div>
+
+            <!--box 10-->
+            <div class="box" onclick="goToCarousel(10)">
+                <div class="box-img">
+                    <img src="Images/Film-card/guardiansofthegalaxy_lob_crd_03.jpg" alt="">
+                </div>
+                <h3>Guardians of the Galaxy</h3>
+                <span>2014</span>  
+            </div>
+
+            <!--box 11-->
+            <div class="box" onclick="goToCarousel(11)">
+                <div class="box-img">
+                    <img src="Images/Film-card/theavengers_lob_crd_03.jpg" alt="">
+                </div>
+                <h3>The Avengers</h3>
+                <span>2012</span>  
+            </div>
+
+            <!--box 12-->
+            <div class="box" onclick="goToCarousel(12)">
+                <div class="box-img">
+                    <img src="Images/Film-card/ant-man_lob_crd_01_8.jpg" alt="">
+                </div>
+                <h3>Ant man</h3>
+                <span>2015</span>  
+            </div>
+
+            <!--box 13-->
+            <div class="box" onclick="goToCarousel(13)">
+                <div class="box-img">
+                    <img src="Images/Film-card/captainamericacivilwar_lob_crd_01_9.jpg" alt="">
+                </div>
+                <h3>Captain America: Civil War</h3>
+                <span>2016</span>  
+            </div>
+
+            <!--box 14-->
+            <div class="box" onclick="goToCarousel(14)">
+                <div class="box-img">
+                    <img src="Images/Film-card/doctorstrange_lob_crd_01_6.jpg" alt="">
+                </div>
+                <h3>Doctor Strange</h3>
+                <span>2016</span>  
+            </div>
+
+            <!--box 15-->
+            <div class="box" onclick="goToCarousel(15)">
+                <div class="box-img">
+                    <img src="Images/Film-card/guardiansofthegalaxyvol.2_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>Guardians of the Galaxy Vol. 2</h3>
+                <span>2017</span>  
+            </div>
+
+            <!--box 16-->
+            <div class="box" onclick="goToCarousel(16)">
+                <div class="box-img">
+                    <img src="Images/Film-card/spider-manhomecoming_lob_crd_02.jpg" alt="">
+                </div>
+                <h3>Spider-Man: Homecoming</h3>
+                <span>2017</span>  
+            </div>
+
+            <!--box 17-->
+            <div class="box" onclick="goToCarousel(17)">
+                <div class="box-img">
+                    <img src="Images/Film-card/thorragnarok_lob_crd_03.jpg" alt="">
+                </div>
+                <h3>Thor: Ragnarok</h3>
+                <span>2017</span>  
+            </div>
+
+            <!--box 18-->
+            <div class="box" onclick="goToCarousel(18)">
+                <div class="box-img">
+                    <img src="Images/Film-card/blackpanther_lob_crd_01_4.jpg" alt="">
+                </div>
+                <h3>Black Panther</h3>
+                <span>2018</span>  
+            </div>
+
+            <!--box 19-->
+            <div class="box" onclick="goToCarousel(19)">
+                <div class="box-img">
+                    <img src="Images/Film-card/avengersinfinitywar_lob_crd_02_1.jpg" alt="">
+                </div>
+                <h3>Avengers: Infinity War</h3>
+                <span>2018</span>  
+            </div>
+
+            <!--box 20-->
+            <div class="box" onclick="goToCarousel(20)">
+                <div class="box-img">
+                    <img src="Images/Film-card/ant-manthewasp_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>Ant-Man and The Wasp</h3>
+                <span>2018</span>  
+            </div>
+
+            <!--box 21-->
+            <div class="box" onclick="goToCarousel(21)">
+                <div class="box-img">
+                    <img src="Images/Film-card/captainmarvel_lob_crd_06.jpg" alt="">
+                </div>
+                <h3>Captain Marvel</h3>
+                <span>2019</span>  
+            </div>
+
+            <!--box 22-->
+            <div class="box" onclick="goToCarousel(22)">
+                <div class="box-img">
+                    <img src="Images/Film-card/avengersendgame_lob_crd_05_2.jpg" alt="">
+                </div>
+                <h3>Avengers: Endgame</h3>
+                <span>2019</span>  
+            </div>
+
+            <!--box 23-->
+            <div class="box" onclick="goToCarousel(23)">
+                <div class="box-img">
+                    <img src="Images/Film-card/spider-manfarfromhome_lob_crd_04_3.jpg" alt="">
+                </div>
+                <h3>Spider-Man: Far From Home</h3>
+                <span>2019</span>  
+            </div>
+
+            <!--box 24-->
+            <div class="box" onclick="goToCarousel(24)">
+                <div class="box-img">
+                    <img src="Images/Film-card/blackwidow_lob_crd_06.jpg" alt="">
+                </div>
+                <h3>Black Widow</h3>
+                <span>2021</span>  
+            </div>
+
+            <!--box 25-->
+            <div class="box" onclick="goToCarousel(25)">
+                <div class="box-img">
+                    <img src="Images/Film-card/shangchi_lob_crd_07.jpg" alt="">
+                </div>
+                <h3>Shang-Chi and The Legend of The Ten Rings</h3>
+                <span>2021</span>  
+            </div>
+
+            <!--box 26-->
+            <div class="box" onclick="goToCarousel(26)">
+                <div class="box-img">
+                    <img src="Images/Film-card/eternals_lob_crd_06.jpg" alt="">
+                </div>
+                <h3>Eternals</h3>
+                <span>2021</span>  
+            </div>
+
+            <!--box 27-->
+            <div class="box" onclick="goToCarousel(27)">
+                <div class="box-img">
+                    <img src="Images/Film-card/spider-mannowayhome_lob_crd_03.jpg" alt="">
+                </div>
+                <h3>Spider-Man: No Way Home</h3>
+                <span>2021</span>  
+            </div>
+
+            <!--box 28-->
+            <div class="box" onclick="goToCarousel(28)">
+                <div class="box-img">
+                    <img src="Images/Film-card/doctorstrangeinthemultiverseofmadness_lob_crd_02_3.jpg" alt="">
+                </div>
+                <h3>Doctor Strange in the Multiverse of Madness</h3>
+                <span>2022</span>  
+            </div>
+
+            <!--box 29-->
+            <div class="box" onclick="goToCarousel(29)">
+                <div class="box-img">
+                    <img src="Images/Film-card/thorloveandthunder_lob_crd_04.jpg" alt="">
+                </div>
+                <h3>Thor: Love and Thunder</h3>
+                <span>2022</span>  
+            </div>
+
+            <!--box 30-->
+            <div class="box" onclick="goToCarousel(30)">
+                <div class="box-img">
+                    <img src="Images/Film-card/blackpantherwakandaforever_lob_crd_06.jpg" alt="">
+                </div>
+                <h3>Black Panther: Wakanda Forever</h3>
+                <span>2022</span>  
+            </div>
+
+            <!--box 31-->
+            <div class="box" onclick="goToCarousel(31)">
+                <div class="box-img">
+                    <img src="Images/Film-card/antmanandthewaspquantumania_lob_crd_03.jpg" alt="">
+                </div>
+                <h3>Ant-Man and The Wasp: Quantumania</h3>
+                <span>2023</span>  
+            </div>
+
+            <!--box 32-->
+            <div class="box" onclick="goToCarousel(32)">
+                <div class="box-img">
+                    <img src="Images/Film-card/guardiansofthegalaxyvolume3_lob_crd_03.jpg" alt="">
+                </div>
+                <h3>Guardians of the Galaxy Vol. 3</h3>
+                <span>2023</span>  
+            </div>
+
+            <!--box 33-->
+            <div class="box" onclick="goToCarousel(33)">
+                <div class="box-img">
+                    <img src="Images/Film-card/themarvels_lob_crd_05.jpg" alt="">
+                </div>
+                <h3>The Marvels</h3>
+                <span>2023</span>  
+            </div>
+
+            <!--box 34-->
+            <div class="box" onclick="goToCarousel(34)">
+                <div class="box-img">
+                    <img src="Images/Film-card/deadpoolandwolverine_lob_crd_03.jpg" alt="">
+                </div>
+                <h3>Deadpool & Wolverine</h3>
+                <span>2024</span>  
+            </div>
+        </div>
+    </section>
+
+
+    <section class="movies" id="movies">
+        <h2 class="heading">Other Movies</h2>
+
+        <div class="movies-container">
+
+            <!--box 01-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/spider-man_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>Spider-Man</h3>
+                <span>2002</span>
+            </div>
+
+            <!--box 02-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/spider-man2_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>Spider-Man 2</h3>
+                <span>2004</span>
+            </div>
+
+            <!--box 03-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/spider-man3_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>Spider-Man 3</h3>
+                <span>2007</span>
+            </div>
+
+            <!--box 04-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/theamazingspider-man_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>The Amazing Spider-Man</h3>
+                <span>2012</span>
+            </div>
+
+            <!--box 05-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/fox_x-mendaysoffuturepast_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>X-Men: Days of Future Past</h3>
+                <span>2014</span>
+            </div>
+
+            <!--box 06-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/deadpool_lob_crd_02.jpg" alt="">
+                </div>
+                <h3>Deadpool</h3>
+                <span>2016</span>
+            </div>
+
+            <!--box 07-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/fox_x-menapocalypse_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>X-Men: Apocalypse</h3>
+                <span>2016</span>
+            </div>
+
+            <!--box 08-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/logan_lob_crd_02.jpg" alt="">
+                </div>
+                <h3>Logan</h3>
+                <span>2017</span>
+            </div>
+
+            <!--box 09-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/deadpool2_lob_crd_02.jpg" alt="">
+                </div>
+                <h3>Deadpool 2</h3>
+                <span>2018</span>
+            </div>
+
+            <!--box 10-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/venom_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>Venom</h3>
+                <span>2018</span>
+            </div>
+
+            <!--box 11-->
+            <div class="box">
+                <div class="box-img">
+                    <img src="Images/Film-card/darkphoenix_lob_crd_01.jpg" alt="">
+                </div>
+                <h3>X-Men: Dark Phoenix</h3>
+                <span>2019</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!--Link to the main.js-->
+
+    <script src="main.js"></script>
+
+    <script>
+        function goToCarousel(itemNumber) {
+            // Connect to the carousel page with fiml card
+            window.location.href = `1page.html?item=${itemNumber}`;
+        }
+    </script>
+
+    <footer>
+        <div class="footerContainer">
+            <div class="socialIcons">
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <div class="footerNav">
+                <ul>
+                    <li><a href="index.html"><i class="fa fa-home" aria-hidden="true"></i></a></li>
+                    <li><a href="films.html">Movies</a></li>
+                    <li><a href="tvshows.html">TV Series</a></li>
+                    <li><a href="upcoming.html">UP Coming</a></li>
+                    <li><a href="#">News</a></li>
+                </ul>
+            </div>
+            
+        </div>
+        <div class="footerBottom">
+            <p>Copyright &copy;2024; Designed by <span class="designer">Nadil Nandinu</span></p>
+        </div>
+    </footer>
+</body>
+</html>
