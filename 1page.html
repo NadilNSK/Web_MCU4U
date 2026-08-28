@@ -20,7 +20,7 @@
             <li><a href="films.html">Movies</a></li>
             <li><a href="tvshows.html">TV Series</a></li>
             <li><a href="upcoming.html">UP Coming</a></li>
-            <li><a href="#">News</a></li>
+            <li><a href="news.html">News</a></li>
         </ul>
 
         <!--This is the search bar-->
@@ -840,7 +840,53 @@
     <!--this is for carousel-box funtion-->
     <script>
         $(document).ready(function(){
-            $('.carousel').carousel();
+            // Parse URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const itemNum = urlParams.get('item');
+            const searchQ = urlParams.get('search');
+
+            if (searchQ) {
+                const q = searchQ.toLowerCase().replace(/[^a-z0-9]/g, '');
+                // Filter the carousel items before initialization
+                $('.carousel-item').each(function() {
+                    const onclickStr = $(this).attr('onclick') || '';
+                    const match = onclickStr.match(/changeBg\('[^']+',\s*'([^']+)'\)/);
+                    if (match && match[1]) {
+                        const title = match[1].toLowerCase().replace(/[^a-z0-9]/g, '');
+                        if (!title.includes(q)) {
+                            $(this).remove(); // Remove non-matching items
+                        }
+                    }
+                });
+            }
+
+            // Initialize Materialize carousel with smooth options
+            $('.carousel').carousel({
+                padding: 100,
+                numVisible: 5
+            });
+
+            if (itemNum) {
+                setTimeout(() => {
+                    const targetItem = $('#item' + itemNum);
+                    if (targetItem.length) {
+                        // The set method is 0-indexed, so we subtract 1
+                        const instance = M.Carousel.getInstance(document.querySelector('.carousel'));
+                        // Get the index of the item among the remaining children
+                        const idx = $('.carousel-item').index(targetItem);
+                        if (idx !== -1) {
+                            instance.set(idx);
+                        }
+                        // Click it to trigger the background and content change
+                        targetItem.click();
+                    }
+                }, 100);
+            } else {
+                setTimeout(() => {
+                    // Click the first available item
+                    $('.carousel-item').first().click();
+                }, 100);
+            }
         });
     </script>
         <footer>
@@ -857,7 +903,7 @@
                         <li><a href="films.html">Movies</a></li>
                         <li><a href="tvshows.html">TV Series</a></li>
                         <li><a href="upcoming.html">UP Coming</a></li>
-                        <li><a href="#">News</a></li>
+                        <li><a href="news.html">News</a></li>
                     </ul>
                 </div>
                 
@@ -866,5 +912,6 @@
                 <p>Copyright &copy;2024; Designed by <span class="designer">Nadil Nandinu</span></p>
             </div>
         </footer>
+    <script src="search.js"></script>
 </body>
 </html>
