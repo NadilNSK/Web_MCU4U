@@ -21,6 +21,28 @@ body {
 }
 
 
+@keyframes slideDownFade {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUpFade {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 /**This is for header-navigation bar , search bar , web name**/
 header {
     position: absolute ;
@@ -32,6 +54,7 @@ header {
     align-items: center;
     padding: 30px 100px;
     z-index: 10;
+    animation: slideDownFade 0.8s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
 }
 
 /**This is for web name**/
@@ -53,16 +76,33 @@ header {
 }
 
 .navigation li a {
+    position: relative;
     color: #ffffff;
     text-decoration: none;
     font-weight: 500;
     letter-spacing: 1px;
     cursor: pointer;
-    transition: 0.3s;
+    transition: color 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.navigation li a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--theme);
+    transition: width 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), left 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
 .navigation li:hover a {
     color: var(--theme);
+}
+
+.navigation li:hover a::after {
+    width: 100%;
+    left: 0;
 }
 
 /**This is for search bar**/
@@ -135,16 +175,11 @@ header {
     position: relative;
     max-width: 550px;
     display: none;
-    visibility: hidden;
-    transform: scale(0);
-    transition: 0.5s;
 }
 
 .content.active {
     display: block;
-    visibility: visible;
-    transform: scale(1);
-    transition: 0.5s;
+    animation: slideUpFade 0.6s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
 }
 
 /**This is for film title banner**/
@@ -204,8 +239,12 @@ header {
     text-decoration: none;
     font-weight: 500;
     text-transform: uppercase;
-    transition: 0.5s;
+    transition: transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1), background-color 0.3s ease;
     cursor: pointer;
+}
+
+.banner .content .button a:active {
+    transform: scale(0.95);
 }
 
 .banner .content .button a:nth-child(2) {

@@ -163,20 +163,34 @@ header {
     margin-top: 2rem;
 }
 
+.box {
+    cursor: pointer;
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    border-radius: 10px;
+}
+
+.box:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(255, 55, 0, 0.1), 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
 .box .box-img {
     width: 100%;
     height: 270px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
 }
 
 .box .box-img img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
-.box .box-img img:hover {
-    transform: translateY(-10px);
-    transition: 0.2s all linear;
+.box:hover .box-img img {
+    transform: scale(1.05);
 }
 
 .box h3 {
